@@ -96,7 +96,7 @@ footer{text-align:center;color:#92958b;font-size:11px;padding:25px}
 </main>
 <footer>AZÔCA · Gestão do Ateliê <span id="ano"></span> · Seus dados ficam salvos neste navegador.</footer>
 <script>
-const CATEGORIAS=['Embalagem','Gesso','Cera de vela','Essência','Molde de silicone','Impermeabilizante','Cortiça','Spray brilho','Pavios e ilhós','Corantes gesso','Corantes velas'];
+const CATEGORIAS=['Embalagem','Gesso','Cera de vela','Essência','Molde de silicone','Impermeabilizante','Cortiça','Spray brilho','Pavios e ilhós','Corantes gesso','Corantes velas','Outros'];
 const hoje=new Date(), mesAtual=hoje.getFullYear()+'-'+String(hoje.getMonth()+1).padStart(2,'0'), dataHoje=hoje.toISOString().slice(0,10);
 let pedidos=JSON.parse(localStorage.getItem('azoca_pedidos')||'[]');
 let despesas=JSON.parse(localStorage.getItem('azoca_despesas')||'[]');
